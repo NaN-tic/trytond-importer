@@ -156,10 +156,10 @@ class ImporterPurchase(ImporterModel):
                     line.unit_price = round_price(record.unit_price)
                 lines_to_save.append(line)
 
-        for to_save in grouped_slice(purchases_to_save):
+        for to_save in grouped_slice(purchases_to_save, count=1000):
             Purchase.save(list(to_save))
 
-        for to_save in grouped_slice(lines_to_save):
+        for to_save in grouped_slice(lines_to_save, count=1000):
             Line.save(list(to_save))
 
         to_confirm += to_process

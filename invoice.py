@@ -202,7 +202,7 @@ class ImporterInvoice(ImporterModel):
             invoice.on_change_lines()
             if 'payment_type' in Invoice._fields:
                 invoice.payment_type = invoice.on_change_with_payment_type()
-        for to_save in grouped_slice(invoices_to_save):
+        for to_save in grouped_slice(invoices_to_save, count=1000):
             Invoice.save(list(to_save))
 
         Invoice.post_batch(invoices_to_post)
