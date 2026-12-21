@@ -509,8 +509,7 @@ class ImporterChart(ImporterModel):
                     ], limit=1)
             if accounts:
                 continue
-            session_id, _, _ = CreateChart.create()
-            create_chart = CreateChart(session_id)
+            create_chart = CreateChart()
             create_chart.account.account_template = chart
             create_chart.account.company = company
             if record.digits:
