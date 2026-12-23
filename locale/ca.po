@@ -2989,3 +2989,39 @@ msgstr "Importar"
 msgctxt "wizard_button:importer.ask_and_import,error_form,end:"
 msgid "Ok"
 msgstr "D'acord"
+
+msgctxt "field:importer.production.routing,calculation:"
+msgid "Calculation"
+msgstr "Càlcul"
+
+msgctxt "field:importer.production.routing,name:"
+msgid "Routing Name"
+msgstr "Nom de la ruta"
+
+msgctxt "field:importer.production.routing,operation:"
+msgid "Operation"
+msgstr "Operació"
+
+msgctxt "field:importer.production.routing,sequence:"
+msgid "Sequence"
+msgstr "Seqüència"
+
+msgctxt "field:importer.production.routing,time_:"
+msgid "Time (minutes)"
+msgstr "Temps (minuts)"
+
+msgctxt "field:importer.production.routing,work_center_category:"
+msgid "Work Center Category"
+msgstr "Categoria del centre de treball"
+
+msgctxt "model:importer.production.routing,name:"
+msgid "Importer Production Routing"
+msgstr "Importador de rutes de producció"
+
+msgctxt "model:ir.message,text:msg_routing_duplicate"
+msgid "More than one routing is named \"%(name)s\"."
+msgstr "Hi ha diverses rutes amb el nom «%(name)s»."
+
+msgctxt "model:ir.message,text:msg_routing_operation"
+msgid "Could not identify a unique operation \"%(operation)s\" for work center category \"%(category)s\"."
+msgstr "No s’ha pogut identificar una única operació «%(operation)s» per a la categoria de centre de treball «%(category)s»."

@@ -34,6 +34,7 @@ from . import discount_formula
 from . import stock
 from . import res
 from . import route
+from . import routing
 from . import user_role
 from . import vacancy
 
@@ -281,6 +282,19 @@ def register():
     Pool.register(
         product.ImporterProductPackagesDepends,
         depends=['product_package'],
+        module='importer', type_='model')
+    Pool.register(
+        routing.ImporterRouting,
+        routing.Importer,
+        depends=['production_routing'],
+        module='importer', type_='model')
+    Pool.register(
+        routing.ImporterRoutingWorkDepends,
+        depends=['production_work'],
+        module='importer', type_='model')
+    Pool.register(
+        routing.ImporterRoutingPlanDepends,
+        depends=['production_plan'],
         module='importer', type_='model')
     Pool.register(
         route.ImporterRoute,

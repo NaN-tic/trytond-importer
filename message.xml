@@ -203,4 +203,13 @@
             <field name="text">Project group %(group)s not found.</field>
         </record>
     </data>
+    <data depends="production_routing">
+        <!-- ir.message -->
+        <record model="ir.message" id="msg_routing_duplicate">
+            <field name="text">More than one routing is named "%(name)s".</field>
+        </record>
+        <record model="ir.message" id="msg_routing_operation">
+            <field name="text">Could not identify a unique operation "%(operation)s" for work center category "%(category)s".</field>
+        </record>
+    </data>
 </tryton>
