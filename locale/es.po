@@ -2992,3 +2992,1006 @@ msgstr "Importar"
 msgctxt "wizard_button:importer.ask_and_import,error_form,end:"
 msgid "Ok"
 msgstr "Aceptar"
+
+msgctxt "field:importer.account.asset,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.account.asset,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.account.chart,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.account.chart,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.account.fiscalyear,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.account.fiscalyear,move_sequence_name:"
+msgid "Move Sequence Name"
+msgstr "Nombre de la secuencia de asientos"
+
+msgctxt "field:importer.account.fiscalyear,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.account.journal,code:"
+msgid "Code"
+msgstr "Código"
+
+msgctxt "field:importer.account.journal,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.account.journal,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.account.journal,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.account.journal,type:"
+msgid "Type"
+msgstr "Tipo"
+
+msgctxt "field:importer.account.move,post_date:"
+msgid "Post Date"
+msgstr "Fecha de contabilización"
+
+msgctxt "field:importer.activity.type,active:"
+msgid "Active"
+msgstr "Activo"
+
+msgctxt "field:importer.activity.type,color:"
+msgid "Color"
+msgstr "Color"
+
+msgctxt "field:importer.activity.type,default_description:"
+msgid "Default Description"
+msgstr "Descripción predeterminada"
+
+msgctxt "field:importer.activity.type,default_duration:"
+msgid "Default Duration"
+msgstr "Duración predeterminada"
+
+msgctxt "field:importer.activity.type,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.activity.type,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
+
+msgctxt "field:importer.asset,active:"
+msgid "Active"
+msgstr "Activo"
+
+msgctxt "field:importer.asset,aeat347_party:"
+msgid "347 Party"
+msgstr "Tercero del modelo 347"
+
+msgctxt "field:importer.asset,aeat347_property:"
+msgid "347 Property"
+msgstr "Inmueble del modelo 347"
+
+msgctxt "field:importer.asset,asset_id:"
+msgid "Asset ID"
+msgstr "Identificador del activo"
+
+msgctxt "field:importer.asset,block:"
+msgid "Block"
+msgstr "Bloque"
+
+msgctxt "field:importer.asset,city:"
+msgid "City"
+msgstr "Ciudad"
+
+msgctxt "field:importer.asset,code:"
+msgid "Code"
+msgstr "Código"
+
+msgctxt "field:importer.asset,company_id:"
+msgid "Company ID"
+msgstr "Identificador de la empresa"
+
+msgctxt "field:importer.asset,company_name:"
+msgid "Company Name"
+msgstr "Nombre de la empresa"
+
+msgctxt "field:importer.asset,complement:"
+msgid "Complement"
+msgstr "Complemento"
+
+msgctxt "field:importer.asset,door:"
+msgid "Door"
+msgstr "Puerta"
+
+msgctxt "field:importer.asset,doorway:"
+msgid "Doorway"
+msgstr "Portal"
+
+msgctxt "field:importer.asset,floor:"
+msgid "Floor"
+msgstr "Piso"
+
+msgctxt "field:importer.asset,land_register:"
+msgid "Land Register"
+msgstr "Referencia catastral"
+
+msgctxt "field:importer.asset,municipality:"
+msgid "Municipality"
+msgstr "Municipio"
+
+msgctxt "field:importer.asset,municipality_code:"
+msgid "Municipality Code"
+msgstr "Código del municipio"
+
+msgctxt "field:importer.asset,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.asset,number:"
+msgid "Number"
+msgstr "Número"
+
+msgctxt "field:importer.asset,number_qualifier:"
+msgid "Number Qualifier"
+msgstr "Calificador del número"
+
+msgctxt "field:importer.asset,number_type:"
+msgid "Number type"
+msgstr "Tipo de número"
+
+msgctxt "field:importer.asset,product_code:"
+msgid "Product Code"
+msgstr "Código de producto"
+
+msgctxt "field:importer.asset,product_name:"
+msgid "Product Name"
+msgstr "Nombre del producto"
+
+msgctxt "field:importer.asset,province_code:"
+msgid "Province Code"
+msgstr "Código de provincia"
+
+msgctxt "field:importer.asset,road_type:"
+msgid "Road Type"
+msgstr "Tipo de vía"
+
+msgctxt "field:importer.asset,situation:"
+msgid "Property Situation"
+msgstr "Situación del inmueble"
+
+msgctxt "field:importer.asset,stair:"
+msgid "Stair"
+msgstr "Escalera"
+
+msgctxt "field:importer.asset,street:"
+msgid "Street"
+msgstr "Calle"
+
+msgctxt "field:importer.asset,type:"
+msgid "Type"
+msgstr "Tipo"
+
+msgctxt "field:importer.asset,zip:"
+msgid "Zip"
+msgstr "Código postal"
+
+msgctxt "field:importer.bank,bic:"
+msgid "BIC"
+msgstr "BIC"
+
+msgctxt "field:importer.bank,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.bank,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.bank,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.bank.account,iban:"
+msgid "IBAN"
+msgstr "IBAN"
+
+msgctxt "field:importer.bank.account,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.bank.account,owner_codes:"
+msgid "Owner Codes"
+msgstr "Códigos de propietarios"
+
+msgctxt "field:importer.bank.account,owner_names:"
+msgid "Owner Names"
+msgstr "Nombres de propietarios"
+
+msgctxt "field:importer.bank.account,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.candidate,application_method:"
+msgid "Application Method"
+msgstr "Método de solicitud"
+
+msgctxt "field:importer.candidate,application_url:"
+msgid "Application URL"
+msgstr "URL de solicitud"
+
+msgctxt "field:importer.candidate,email:"
+msgid "E-mail"
+msgstr "Correo electrónico"
+
+msgctxt "field:importer.candidate,party_name:"
+msgid "Party Name"
+msgstr "Nombre del tercero"
+
+msgctxt "field:importer.candidate,phase:"
+msgid "Phase"
+msgstr "Fase"
+
+msgctxt "field:importer.candidate,phone:"
+msgid "Phone"
+msgstr "Teléfono"
+
+msgctxt "field:importer.candidate,profile_url:"
+msgid "Profile URL"
+msgstr "URL del perfil"
+
+msgctxt "field:importer.candidate,vacancy:"
+msgid "Vacancy"
+msgstr "Vacante"
+
+msgctxt "field:importer.company,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.company,party_code:"
+msgid "Party code"
+msgstr "Código del tercero"
+
+msgctxt "field:importer.company,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.country,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.country,name:"
+msgid "name"
+msgstr "nombre"
+
+msgctxt "field:importer.country,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.country.postal_codes,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.country.postal_codes,name:"
+msgid "name"
+msgstr "nombre"
+
+msgctxt "field:importer.country.postal_codes,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.currency,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.currency,name:"
+msgid "name"
+msgstr "nombre"
+
+msgctxt "field:importer.currency,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.employee,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.employee,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.invoice,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.invoice,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.language,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.language,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.location,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.location,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.order_point,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.order_point,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.party,active:"
+msgid "Active"
+msgstr "Activo"
+
+msgctxt "field:importer.party,agent:"
+msgid "Agent (code)"
+msgstr "Agente (código)"
+
+msgctxt "field:importer.party,customer:"
+msgid "Customer"
+msgstr "Cliente"
+
+msgctxt "field:importer.party,default_payable_bank_account:"
+msgid "Default payable bank account"
+msgstr "Cuenta bancaria de pago predeterminada"
+
+msgctxt "field:importer.party,default_payable_company_bank_account:"
+msgid "Default payable company  Bank Account"
+msgstr "Cuenta bancaria de pago predeterminada de la empresa"
+
+msgctxt "field:importer.party,default_receivable_bank_account:"
+msgid "Default receivable bank account"
+msgstr "Cuenta bancaria de cobro predeterminada"
+
+msgctxt "field:importer.party,default_receivable_company_bank_account:"
+msgid "Default receivable company Bank Account"
+msgstr "Cuenta bancaria de cobro predeterminada de la empresa"
+
+msgctxt "field:importer.party,incoterm_name:"
+msgid "Incoterm Name"
+msgstr "Nombre del Incoterm"
+
+msgctxt "field:importer.party,incoterm_place:"
+msgid "Incoterm Place"
+msgstr "Lugar del Incoterm"
+
+msgctxt "field:importer.party,incoterm_purchase_name:"
+msgid "Incoterm Purchase Name"
+msgstr "Nombre del Incoterm de compra"
+
+msgctxt "field:importer.party,incoterm_purchase_place:"
+msgid "Incoterm Purchase Place"
+msgstr "Lugar del Incoterm de compra"
+
+msgctxt "field:importer.party,sii_identifier_type:"
+msgid "SII Identification Type"
+msgstr "Tipo de identificación del SII"
+
+msgctxt "field:importer.party,supplier:"
+msgid "Supplier"
+msgstr "Proveedor"
+
+msgctxt "field:importer.party.configuration,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.party.configuration,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.party.credit,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.party.credit,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.party.holidays,from_day:"
+msgid "From Day"
+msgstr "Día de inicio"
+
+msgctxt "field:importer.party.holidays,from_month:"
+msgid "From Month"
+msgstr "Mes de inicio"
+
+msgctxt "field:importer.party.holidays,party_code:"
+msgid "Party Code"
+msgstr "Código del tercero"
+
+msgctxt "field:importer.party.holidays,thru_day:"
+msgid "Thru Day"
+msgstr "Día de fin"
+
+msgctxt "field:importer.party.holidays,thru_month:"
+msgid "Thru Month"
+msgstr "Mes de fin"
+
+msgctxt "field:importer.price_list,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.price_list,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.product,alcohol_content:"
+msgid "Alcohol Content"
+msgstr "Contenido de alcohol"
+
+msgctxt "field:importer.product,bom_route:"
+msgid "BOM Route"
+msgstr "Ruta de la lista de materiales"
+
+msgctxt "field:importer.product,brand_product_identifier:"
+msgid "Brand Product Identifier"
+msgstr "Identificador de producto de la marca"
+
+msgctxt "field:importer.product,ean:"
+msgid "EAN"
+msgstr "EAN"
+
+msgctxt "field:importer.product,height:"
+msgid "Height"
+msgstr "Altura"
+
+msgctxt "field:importer.product,height_uom:"
+msgid "Height Uom"
+msgstr "Unidad de medida de la altura"
+
+msgctxt "field:importer.product,length:"
+msgid "Length"
+msgstr "Longitud"
+
+msgctxt "field:importer.product,length_uom:"
+msgid "Length Uom"
+msgstr "Unidad de medida de la longitud"
+
+msgctxt "field:importer.product,manufacturer_part_identifier:"
+msgid "Manufacturer Part Identifier"
+msgstr "Identificador de la pieza del fabricante"
+
+msgctxt "field:importer.product,packages:"
+msgid "Packages"
+msgstr "Paquetes"
+
+msgctxt "field:importer.product,volume:"
+msgid "Volume"
+msgstr "Volumen"
+
+msgctxt "field:importer.product,volume:"
+msgid "Volume (m3)"
+msgstr "Volumen (m³)"
+
+msgctxt "field:importer.product,volume_uom:"
+msgid "Volume Uom"
+msgstr "Unidad de medida del volumen"
+
+msgctxt "field:importer.product,weight:"
+msgid "Weight"
+msgstr "Peso"
+
+msgctxt "field:importer.product,weight:"
+msgid "Weight (kg)"
+msgstr "Peso (kg)"
+
+msgctxt "field:importer.product,weight_uom:"
+msgid "Weight Uom"
+msgstr "Unidad de medida del peso"
+
+msgctxt "field:importer.product,width:"
+msgid "Width"
+msgstr "Ancho"
+
+msgctxt "field:importer.product,width_uom:"
+msgid "Width Uom"
+msgstr "Unidad de medida del ancho"
+
+msgctxt "field:importer.product.configuration,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.product.configuration,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.product.customer,code:"
+msgid "Code"
+msgstr "Código"
+
+msgctxt "field:importer.product.customer,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.product.customer,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.product.customer,party:"
+msgid "Party"
+msgstr "Tercero"
+
+msgctxt "field:importer.product.customer,product:"
+msgid "Product"
+msgstr "Producto"
+
+msgctxt "field:importer.product.customer,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.product.customer,template:"
+msgid "Template"
+msgstr "Plantilla"
+
+msgctxt "field:importer.product.supplier,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:importer.product_codes,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.product_codes,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.production.bom,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.production.bom,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.production.configuration,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.production.configuration,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.production_routes,calculation:"
+msgid "Calculation"
+msgstr "Cálculo"
+
+msgctxt "field:importer.production_routes,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.production_routes,name:"
+msgid "Route name"
+msgstr "Nombre de la ruta"
+
+msgctxt "field:importer.production_routes,notes:"
+msgid "Notes"
+msgstr "Notas"
+
+msgctxt "field:importer.production_routes,operation_type:"
+msgid "Operation Type"
+msgstr "Tipo de operación"
+
+msgctxt "field:importer.production_routes,quantity:"
+msgid "Quantity"
+msgstr "Cantidad"
+
+msgctxt "field:importer.production_routes,quantity_uom:"
+msgid "Quantity Uom"
+msgstr "Unidad de medida de la cantidad"
+
+msgctxt "field:importer.production_routes,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.production_routes,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
+
+msgctxt "field:importer.production_routes,subcontracted_product:"
+msgid "Subcontract Product"
+msgstr "Producto subcontratado"
+
+msgctxt "field:importer.production_routes,time_:"
+msgid "Time (minutes)"
+msgstr "Tiempo (minutos)"
+
+msgctxt "field:importer.production_routes,uom:"
+msgid "Uom"
+msgstr "Unidad de medida"
+
+msgctxt "field:importer.production_routes,workcenter_category:"
+msgid "Work Center Category"
+msgstr "Categoría del centro de trabajo"
+
+msgctxt "field:importer.project.work.status,active:"
+msgid "Active"
+msgstr "Activo"
+
+msgctxt "field:importer.project.work.status,count:"
+msgid "Count"
+msgstr "Contador"
+
+msgctxt "field:importer.project.work.status,default:"
+msgid "Default"
+msgstr "Por defecto"
+
+msgctxt "field:importer.project.work.status,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.project.work.status,progress:"
+msgid "Progress"
+msgstr "Progreso"
+
+msgctxt "field:importer.project.work.status,project:"
+msgid "Project"
+msgstr "Proyecto"
+
+msgctxt "field:importer.project.work.status,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
+
+msgctxt "field:importer.project.work.status,task:"
+msgid "Task"
+msgstr "Tarea"
+
+msgctxt "field:importer.project.work.tracker,active:"
+msgid "Active"
+msgstr "Activo"
+
+msgctxt "field:importer.project.work.tracker,group:"
+msgid "Group"
+msgstr "Grupo"
+
+msgctxt "field:importer.project.work.tracker,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.project.work.tracker,workflow:"
+msgid "Workflow"
+msgstr "Flujo de trabajo"
+
+msgctxt "field:importer.project.work.workflow,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.project.work.workflow,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
+
+msgctxt "field:importer.project.work.workflow,status:"
+msgid "Status"
+msgstr "Estado"
+
+msgctxt "field:importer.purchase,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.purchase,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.purchase.configuration,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.purchase.configuration,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.role,groups:"
+msgid "Groups"
+msgstr "Grupos"
+
+msgctxt "field:importer.role,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.role,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:importer.role,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.sale,discount:"
+msgid "Discount"
+msgstr "Descuento"
+
+msgctxt "field:importer.sale.configuration,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.sale.configuration,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.sequence,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.sequence,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.spanish_bank,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.spanish_bank,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "field:importer.user,metadata:"
+msgid "Metadata"
+msgstr "Metadatos"
+
+msgctxt "field:importer.user,row_number:"
+msgid "Row Number"
+msgstr "Número de fila"
+
+msgctxt "help:importer,commit_chunks:"
+msgid ""
+"By default, data is committed at the very end of the process. However, for "
+"very large imports, committing can improve performance."
+msgstr ""
+"Por defecto, los cambios se confirman al final del proceso. En importaciones"
+" muy grandes, confirmarlos por lotes puede mejorar el rendimiento."
+
+msgctxt "help:importer,data_start_row:"
+msgid ""
+"Spreadsheet row number where actual data starts. If headers are used, the "
+"header is assumed to be on the previous row."
+msgstr ""
+"Número de la fila de la hoja de cálculo donde comienzan los datos. Si hay "
+"encabezados, se supone que están en la fila anterior."
+
+msgctxt "help:importer,use_subtransactions:"
+msgid ""
+"Subtransactions make the import process more robust, allowing it to recover "
+"from database errors but can be slower when importing many thousands of "
+"records."
+msgstr ""
+"Las subtransacciones permiten que la importación se recupere de los errores "
+"de la base de datos, pero pueden ralentizar el proceso al importar miles de "
+"registros."
+
+msgctxt "help:importer.product.supplier,company:"
+msgid ""
+"Company field can be used to set company-dependent fields.Better sort "
+"records by company prior to import for better performance."
+msgstr ""
+"El campo Empresa permite definir los campos que dependen de la empresa. Para"
+" mejorar el rendimiento, ordena los registros por empresa antes de "
+"importarlos."
+
+msgctxt "help:importer.production_routes,calculation:"
+msgid "standard/fixed"
+msgstr "«standard» (estándar) o «fixed» (fijo)"
+
+msgctxt "help:importer.production_routes,time_:"
+msgid "In minutes"
+msgstr "En minutos."
+
+msgctxt "help:importer.role,groups:"
+msgid "Comma separated list of group names"
+msgstr "Lista de nombres de grupo separados por comas"
+
+msgctxt "help:importer.user,companies:"
+msgid "Pipe '|' separated list of company names"
+msgstr "Lista de nombres de empresas separados por barras verticales «|»"
+
+msgctxt "model:importer,string:"
+msgid "Importer"
+msgstr "Importador"
+
+msgctxt "model:importer.account.asset,string:"
+msgid "Importer Account Asset"
+msgstr "Importador de activos contables"
+
+msgctxt "model:importer.account.journal,string:"
+msgid "Importer Account Journal"
+msgstr "Importador de diarios contables"
+
+msgctxt "model:importer.account.move,string:"
+msgid "Importer Account Move"
+msgstr "Importador de asientos contables"
+
+msgctxt "model:importer.bank,name:"
+msgid "Importer Bank"
+msgstr "Importador de bancos"
+
+msgctxt "model:importer.bank,string:"
+msgid "Importer Bank"
+msgstr "Importador de bancos"
+
+msgctxt "model:importer.bank.account,string:"
+msgid "Importer Bank Account"
+msgstr "Importador de cuentas bancarias"
+
+msgctxt "model:importer.carrier,string:"
+msgid "Importer Carrier"
+msgstr "Importador de transportistas"
+
+msgctxt "model:importer.column,string:"
+msgid "Importer Column"
+msgstr "Columna del importador"
+
+msgctxt "model:importer.company,string:"
+msgid "Importer Company"
+msgstr "Importador de empresas"
+
+msgctxt "model:importer.country,string:"
+msgid "Importer Country"
+msgstr "Importador de países"
+
+msgctxt "model:importer.currency,string:"
+msgid "Importer Currency"
+msgstr "Importador de monedas"
+
+msgctxt "model:importer.import.ask,string:"
+msgid "Importer Import Ask"
+msgstr "Inicio de la importación"
+
+msgctxt "model:importer.import.ask.error,string:"
+msgid "Importer Import Ask Error"
+msgstr "Error al iniciar la importación"
+
+msgctxt "model:importer.invoice,string:"
+msgid "Importer Invoice"
+msgstr "Importador de facturas"
+
+msgctxt "model:importer.language,string:"
+msgid "Importer Language"
+msgstr "Importador de idiomas"
+
+msgctxt "model:importer.location,string:"
+msgid "Importer Location"
+msgstr "Importador de ubicaciones"
+
+msgctxt "model:importer.log,string:"
+msgid "Importer Log"
+msgstr "Registro del importador"
+
+msgctxt "model:importer.lot,string:"
+msgid "Importer Lot"
+msgstr "Importador de lotes"
+
+msgctxt "model:importer.meta,string:"
+msgid "Importer Meta"
+msgstr "Metadatos del importador"
+
+msgctxt "model:importer.party,string:"
+msgid "Importer Party"
+msgstr "Importador de terceros"
+
+msgctxt "model:importer.party.configuration,string:"
+msgid "Importer Party Configuration"
+msgstr "Configuración del importador de terceros"
+
+msgctxt "model:importer.party.credit,string:"
+msgid "Importer Party Credit"
+msgstr "Importador de créditos de terceros"
+
+msgctxt "model:importer.price_list,string:"
+msgid "Importer Price List"
+msgstr "Importador de tarifas"
+
+msgctxt "model:importer.product,string:"
+msgid "Importer Product"
+msgstr "Importador de productos"
+
+msgctxt "model:importer.product.configuration,string:"
+msgid "Importer Product Configuration"
+msgstr "Configuración del importador de productos"
+
+msgctxt "model:importer.product.customer,string:"
+msgid "Importer Product Customer"
+msgstr "Importador de clientes de productos"
+
+msgctxt "model:importer.product.supplier,string:"
+msgid "Importer Product Supplier"
+msgstr "Importador de proveedores de productos"
+
+msgctxt "model:importer.production.bom,string:"
+msgid "Importer Production Bom"
+msgstr "Importador de listas de materiales de producción"
+
+msgctxt "model:importer.production.configuration,string:"
+msgid "Importer Production Configuration"
+msgstr "Configuración del importador de producción"
+
+msgctxt "model:importer.production_routes,name:"
+msgid "Importer Stock Move"
+msgstr "Importador de movimientos de existencias"
+
+msgctxt "model:importer.purchase,string:"
+msgid "Importer Purchase"
+msgstr "Importador de compras"
+
+msgctxt "model:importer.purchase.configuration,string:"
+msgid "Importer Purchase Configuration"
+msgstr "Configuración del importador de compras"
+
+msgctxt "model:importer.role,name:"
+msgid "Importer Role"
+msgstr "Importador de roles"
+
+msgctxt "model:importer.role,string:"
+msgid "Importer Role"
+msgstr "Importador de roles"
+
+msgctxt "model:importer.sale,string:"
+msgid "Importer Sale"
+msgstr "Importador de ventas"
+
+msgctxt "model:importer.sale.configuration,string:"
+msgid "Importer Sale Configuration"
+msgstr "Configuración del importador de ventas"
+
+msgctxt "model:importer.source_column,string:"
+msgid "Importer Source Column"
+msgstr "Columna de origen del importador"
+
+msgctxt "model:importer.spanish_bank,name:"
+msgid "Importer Spanish Bank"
+msgstr "Importador de bancos españoles"
+
+msgctxt "model:importer.spanish_bank,string:"
+msgid "Importer Spanish Bank"
+msgstr "Importador de bancos españoles"
+
+msgctxt "model:importer.stock.move,string:"
+msgid "Importer Stock Move"
+msgstr "Importador de movimientos de existencias"
+
+msgctxt "model:importer.user,string:"
+msgid "Importer User"
+msgstr "Importador de usuarios"
+
+msgctxt "model:ir.message,text:agent_not_found"
+msgid "Agent not found for Agent %(agent)s and plan %(plan)s."
+msgstr "No se ha encontrado el agente %(agent)s para el plan %(plan)s."
+
+msgctxt "model:ir.message,text:msg_bank_name_required"
+msgid "The bank name is required."
+msgstr "Se requiere el nombre del banco."
+
+msgctxt "model:ir.message,text:msg_holidays_party_not_found"
+msgid "Party code %(party)s not found."
+msgstr "Código de tercero %(party)s no encontrado."
+
+msgctxt "model:ir.message,text:msg_project_group_not_found"
+msgid "Project group %(group)s not found."
+msgstr "Grupo de proyecto %(group)s no encontrado."
+
+msgctxt "model:ir.message,text:msg_project_workflow_not_found"
+msgid "Project workflow %(workflow)s not found."
+msgstr "Flujo de trabajo del proyecto %(workflow)s no encontrado."
+
+msgctxt "model:ir.message,text:msg_status_not_found"
+msgid "Status %(status)s not found."
+msgstr "Estado %(status)s no encontrado."
